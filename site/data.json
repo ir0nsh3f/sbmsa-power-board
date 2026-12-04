@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-03T07:17:25.756253Z",
+  "last_checked": "2026-12-04T07:55:29.985005Z",
   "status": "error",
   "errors": [
     "flag Mahomes: ValueError: Missing standings or schedule table",
@@ -11469,70 +11469,70 @@
   "division_status": {
     "flag|Mahomes": {
       "status": "error",
-      "last_checked": "2026-12-03T07:17:25.756253Z",
+      "last_checked": "2026-12-04T07:55:29.985005Z",
       "last_successful_check": "2026-12-02T02:25:57.888569Z",
       "data_updated": "2026-10-29T05:47:17.749446Z",
       "error": "flag Mahomes: ValueError: Missing standings or schedule table"
     },
     "flag|Burrow": {
       "status": "error",
-      "last_checked": "2026-12-03T07:17:25.756253Z",
+      "last_checked": "2026-12-04T07:55:29.985005Z",
       "last_successful_check": "2026-12-02T02:25:57.888569Z",
       "data_updated": "2026-10-31T21:33:12.488875Z",
       "error": "flag Burrow: ValueError: Missing standings or schedule table"
     },
     "flag|Jackson": {
       "status": "error",
-      "last_checked": "2026-12-03T07:17:25.756253Z",
+      "last_checked": "2026-12-04T07:55:29.985005Z",
       "last_successful_check": "2026-12-02T02:25:57.888569Z",
       "data_updated": "2026-10-31T21:33:12.488875Z",
       "error": "flag Jackson: ValueError: Missing standings or schedule table"
     },
     "8u|Pulisic": {
       "status": "error",
-      "last_checked": "2026-12-03T07:17:25.756253Z",
+      "last_checked": "2026-12-04T07:55:29.985005Z",
       "last_successful_check": "2026-12-02T02:25:57.888569Z",
       "data_updated": "2026-10-25T16:18:15.292669Z",
       "error": "8u Pulisic: ValueError: Missing standings or schedule table"
     },
     "8u|Messi": {
       "status": "error",
-      "last_checked": "2026-12-03T07:17:25.756253Z",
+      "last_checked": "2026-12-04T07:55:29.985005Z",
       "last_successful_check": "2026-12-02T02:25:57.888569Z",
       "data_updated": "2026-10-27T05:03:38.839608Z",
       "error": "8u Messi: ValueError: Missing standings or schedule table"
     },
     "6u|Messi": {
       "status": "error",
-      "last_checked": "2026-12-03T07:17:25.756253Z",
+      "last_checked": "2026-12-04T07:55:29.985005Z",
       "last_successful_check": "2026-12-02T02:25:57.888569Z",
       "data_updated": "2026-10-29T05:47:17.749446Z",
       "error": "6u Messi: ValueError: Missing standings or schedule table"
     },
     "6u|Haaland": {
       "status": "error",
-      "last_checked": "2026-12-03T07:17:25.756253Z",
+      "last_checked": "2026-12-04T07:55:29.985005Z",
       "last_successful_check": "2026-12-02T02:25:57.888569Z",
       "data_updated": "2026-10-28T05:41:32.412800Z",
       "error": "6u Haaland: ValueError: Missing standings or schedule table"
     },
     "6u|Mbappe": {
       "status": "error",
-      "last_checked": "2026-12-03T07:17:25.756253Z",
+      "last_checked": "2026-12-04T07:55:29.985005Z",
       "last_successful_check": "2026-12-02T02:25:57.888569Z",
       "data_updated": "2026-10-27T05:03:38.839608Z",
       "error": "6u Mbappe: ValueError: Missing standings or schedule table"
     },
     "5ug|Akers": {
       "status": "error",
-      "last_checked": "2026-12-03T07:17:25.756253Z",
+      "last_checked": "2026-12-04T07:55:29.985005Z",
       "last_successful_check": "2026-12-02T02:25:57.888569Z",
       "data_updated": "2026-10-27T05:03:38.839608Z",
       "error": "5ug Akers: ValueError: Missing standings or schedule table"
     },
     "5ug|Boxx": {
       "status": "error",
-      "last_checked": "2026-12-03T07:17:25.756253Z",
+      "last_checked": "2026-12-04T07:55:29.985005Z",
       "last_successful_check": "2026-12-02T02:25:57.888569Z",
       "data_updated": "2026-10-28T05:41:32.412800Z",
       "error": "5ug Boxx: ValueError: Missing standings or schedule table"
